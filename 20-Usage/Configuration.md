@@ -48,19 +48,19 @@ const q = new QuillLog({
 
 #### Configuration Options / 設定選項
 
-- `format`: The format of the log messages.
-- `level`: An object defining different log levels and their configurations.
-  - `color`: The color of the log message.
-  - `use`: The console method to use (e.g., `log`, `info`, `error`, `debug`).
-  - `format`: The format of the log message for this level.
-  - `prefix`: The prefix for the log message.
-  - `files`: Configuration for file logging.
-    - `name`: The name format for the log files.
-    - `logDirectory`: The directory where log files will be stored.
-- `files`: General file logging configuration.
-  - `logDirectory`: The directory where log files will be stored.
-  - `logName`: The name format for the log files.
-  - `bufferSize`: The size of the buffer before flushing to the file.
-  - `flushInterval`: The interval (in milliseconds) to flush the buffer to the file.
-  - `maxFileSize`: The maximum size (in KB) of a log file before it is rotated.
-  - `retentionDays`: The number of days to retain log files before they are deleted.
+- `format`: The format of the log messages. / 日誌消息的格式。
+- `level`: An object defining different log levels and their configurations. / 定義不同日誌級別及其配置的對象。
+    - `color`: The color of the log message. / 日誌消息的顏色。
+    - `use`: The console method to use (e.g., `log`, `info`, `error`, `debug`). / 使用的控制台方法（例如，`log`，`info`，`error`，`debug`）。
+    - `format`: The format of the log message for this level. / 此級別的日誌消息格式。
+    - `prefix`: The prefix for the log message. / 日誌消息的前綴。
+    - `files`: Configuration for file logging. / 文件日誌的配置。
+        - `name`: The name format for the log files. / 日誌文件的名稱格式。
+        - `logDirectory`: The directory where log files will be stored. / 存儲日誌文件的目錄。
+- `files`: General file logging configuration. / 一般文件日誌配置。
+    - `logDirectory`: The directory where log files will be stored. / 存儲日誌文件的目錄。
+    - `logName`: The name format for the log files. / 日誌文件的名稱格式。
+    - `bufferSize`: The size of the buffer before flushing to the file. / 刷新到文件之前的緩衝區大小。
+    - `flushInterval`: The interval (in milliseconds) to flush the buffer to the file. / 刷新緩衝區到文件的間隔時間（毫秒）。
+    - `maxFileSize`: The maximum size (in KB) of a log file before it is rotated. / 日誌文件在旋轉之前的最大大小（KB）。
+    - `retentionDays`: The number of days to retain log files before they are deleted. / 日誌文件在刪除之前的保留天數。
